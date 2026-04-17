@@ -43,7 +43,7 @@ export default function Hero() {
             variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } }}
             className="text-white text-5xl lg:text-7xl font-black mb-8 leading-tight drop-shadow-2xl"
           >
-            WELCOME TO OUR <br className="hidden sm:block" /> UNIVERSITY
+            WELCOME TO OUR <br className="hidden sm:block" /> SCHOOL
           </motion.h1>
 
           <motion.a 
