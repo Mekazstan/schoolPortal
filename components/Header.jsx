@@ -25,7 +25,7 @@ export default function Header() {
             </div>
             <div>
               <p className="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-[2px]">Call Us</p>
-              <p className="text-sm font-semibold text-gray-700 whitespace-nowrap">+01 (213) 471-7207</p>
+              <p className="text-sm font-semibold text-gray-700 whitespace-nowrap">+234 812 345 6789</p>
             </div>
           </div>
 
@@ -45,7 +45,7 @@ export default function Header() {
             </div>
             <div>
               <p className="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-[2px]">Locate Us</p>
-              <p className="text-sm font-semibold text-gray-700 whitespace-nowrap">210 Wells Fargo Drive, Houston</p>
+              <p className="text-sm font-semibold text-gray-700 whitespace-nowrap">27 Alexandria Crescent, Wuse 2, Abuja 900108</p>
             </div>
           </div>
 
